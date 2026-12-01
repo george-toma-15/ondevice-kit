@@ -1,6 +1,24 @@
 A Kotlin Multiplatform library for Android and iOS that wraps on-device AI capabilities behind a common API,
 so they can be easily used in KMP projects. Includes demo apps for both platforms.
 
+### Capabilities
+
+- **Text summarization**: `summarize(text)` returns a short summary of the given text.
+- **Image description**: `describeImage(image)` describes an encoded image (JPEG, PNG, …) in a few sentences.
+- **Model management**: `getModelStatus()` and `downloadModel(onProgress)` check whether the model is ready
+  and download it when needed.
+
+Everything runs on the device; no prompt or image leaves it.
+
+### Models
+
+| Model | Platforms | Notes |
+|---|---|---|
+| [Gemma 4 E2B](https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm) via [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) | Android, iOS | Downloaded by the library on first use (~2.6 GB) from Hugging Face. Runs on the GPU, falling back to the CPU. Apache-2.0. |
+| [Apple Foundation Models](https://developer.apple.com/documentation/foundationmodels) | iOS | Built into the OS: no download. iOS 26+ on Apple Intelligence devices; image description needs iOS 27+. |
+
+On iOS you choose the model by picking the matching Swift package product (see below).
+
 * [/ondevice-kit](./ondevice-kit/src) is the library. Public API lives in
   [commonMain](./ondevice-kit/src/commonMain/kotlin); platform implementations in `androidMain` / `iosMain`.
 * [/swift](./swift) holds the Swift half of the iOS library, shipped as a Swift package ([Package.swift](./Package.swift)).
@@ -72,7 +90,3 @@ Use the run button in your IDE's editor gutter, or run tests using Gradle tasks:
 ### License
 
 Licensed under the [Apache License 2.0](./LICENSE).
-
----
-
-Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html)…
