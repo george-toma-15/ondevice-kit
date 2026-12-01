@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Downloads the Gemma model. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application>
+        <!-- Lets LiteRT-LM use the GPU backend; optional, so devices without them fall back to the CPU. -->
+        <uses-native-library android:name="libOpenCL.so" android:required="false" />
+        <uses-native-library android:name="libvndksupport.so" android:required="false" />
+    </application>
+
+</manifest>
