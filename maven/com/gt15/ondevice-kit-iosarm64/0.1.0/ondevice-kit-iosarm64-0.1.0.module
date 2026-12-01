@@ -1,0 +1,158 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../ondevice-kit/0.1.0/ondevice-kit-0.1.0.module",
+    "group": "com.gt15",
+    "module": "ondevice-kit",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-darwin",
+          "version": {
+            "requires": "3.6.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.9.1"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.6.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ondevice-kit-iosArm64Main-0.1.0.klib",
+          "url": "ondevice-kit-iosarm64-0.1.0.klib",
+          "size": 27851,
+          "sha512": "54540564345d5956338908bdf412d84b5bc83d292601abf6a943d166d773497a28f9879fff69bd627eb7ebb66e29c81fe0c0a4443366b68ca9385555813d2d45",
+          "sha256": "ebdf1764f080080699403b81ee2d16d50ffe8db764bd812e7951298d7805bea6",
+          "sha1": "a52525ecda08385f786ade55a5d2fa0900e3ddee",
+          "md5": "2dd872229ea46ebd39b3327407dd031d"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "ondevice-kit-iosarm64-0.1.0-sources.jar",
+          "url": "ondevice-kit-iosarm64-0.1.0-sources.jar",
+          "size": 7946,
+          "sha512": "2bf77ad7fd084fabbd97f5f439a2d5a601efe7d9f3a4ea30d0db01b21d6291fbdcff0049f64ee9a54afeaf217afb6dd39260700d78841d9846b9adde36d15ac4",
+          "sha256": "b82ae6065edf62cf1448f56b81f8c951bdc8784fe18e39b6ccd57d93df83ea51",
+          "sha1": "9ba7631bd3a956c0f61593840ac675d2ae91ef1e",
+          "md5": "881789a0b261b568dee5dba40fba73e9"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-darwin",
+          "version": {
+            "requires": "3.6.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.9.1"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.6.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ondevice-kit-iosarm64-0.1.0-metadata.jar",
+          "url": "ondevice-kit-iosarm64-0.1.0-metadata.jar",
+          "size": 4875,
+          "sha512": "db215c78d734ec856f45f1f3aaa2a9d8c8a9e3ac01635bbc972b11d15c99e44161f3649150bd4835143c847c4f5a55d4455bda1b870716c8cafe7b12e7d2584d",
+          "sha256": "3033525d16cdc8dcebcb20e4c1666ce835516b9e9f308733f99f845d4602e124",
+          "sha1": "40370c147988eeb7ad78547a17413ecf8e3be337",
+          "md5": "d1456834597f3adf7d24ce5b61e42f34"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../ondevice-kit/0.1.0/ondevice-kit-0.1.0.module",
+    "group": "com.gt15",
+    "module": "ondevice-kit",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ondevice-kit.aar",
+          "url": "ondevice-kit-android-0.1.0.aar",
+          "size": 27082,
+          "sha512": "4047a95ad4576b6875fd2313c11c2b6ff3cf4dcd5a84e5b7abc164dcc63d63cea5e2d5713fed652a49c8e11589cbebd82c6b9530830ca9b11ffa8fbf709b2df6",
+          "sha256": "0d061f5a40b8cb2c28ea6eb7a6f7328038e84ad7fff835a6319e9031a9d624af",
+          "sha1": "9f5a27bf6f45dfdcebc73cea4f1948e8092006b4",
+          "md5": "76255e6db4ce7e854f691e332d614459"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "com.google.ai.edge.litertlm",
+          "module": "litertlm-android",
+          "version": {
+            "requires": "0.19.1"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-android",
+          "version": {
+            "requires": "3.6.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.9.1"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.6.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ondevice-kit.aar",
+          "url": "ondevice-kit-android-0.1.0.aar",
+          "size": 27082,
+          "sha512": "4047a95ad4576b6875fd2313c11c2b6ff3cf4dcd5a84e5b7abc164dcc63d63cea5e2d5713fed652a49c8e11589cbebd82c6b9530830ca9b11ffa8fbf709b2df6",
+          "sha256": "0d061f5a40b8cb2c28ea6eb7a6f7328038e84ad7fff835a6319e9031a9d624af",
+          "sha1": "9f5a27bf6f45dfdcebc73cea4f1948e8092006b4",
+          "md5": "76255e6db4ce7e854f691e332d614459"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "ondevice-kit-android-0.1.0-sources.jar",
+          "url": "ondevice-kit-android-0.1.0-sources.jar",
+          "size": 6892,
+          "sha512": "991ce2c13a12e1f19090ef80674baf5f1e7a16df6fa836cf047ef2969a995764204c2ce52808c01c58057bd96c1d872f7ac002c0b0e294615af64cb6d38f28eb",
+          "sha256": "367251ec003d82b6ad0fd8e7adcf72246a28ce583e376a7d61dcb5762ebbcb62",
+          "sha1": "ae6560010a02f8cdd3784798d04e8ce495d9d563",
+          "md5": "a23ff67fbb3a9f859491b081a25e9421"
+        }
+      ]
+    }
+  ]
+}

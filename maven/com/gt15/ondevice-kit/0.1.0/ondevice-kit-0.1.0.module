@@ -1,0 +1,247 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.gt15",
+    "module": "ondevice-kit",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.9.1"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.6.1"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-darwin",
+          "version": {
+            "requires": "3.6.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ondevice-kit-metadata-0.1.0.jar",
+          "url": "ondevice-kit-0.1.0.jar",
+          "size": 5113,
+          "sha512": "7b0ccdb6ecbf0d1f11e798c3ab370720f18ee6487a91b909faa6d15acfa3a1c2c4fcd6eb8518d857f64aca541d1f4d8ff80fba968cab607b96fa8bf75e5091e8",
+          "sha256": "da03568ec4f1cf1738650134e41bcf0793031161441dcf1d0aea38eeb17ebc94",
+          "sha1": "792fbc64180e7e974354e2d6785852c84ea9fd55",
+          "md5": "e6c05348840fed575a17c18765b07a40"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "ondevice-kit-kotlin-0.1.0-sources.jar",
+          "url": "ondevice-kit-0.1.0-sources.jar",
+          "size": 7946,
+          "sha512": "1e698fbad1a983f46b88699a058af98b39aba325b746b2b91e24fc9c42b0da3e29c4a5110cf41b461d573e2a50fb95e19fdc244469e57523fe3f7c97fabdb15d",
+          "sha256": "4c066bd8e9382c270f3254d91f96ce0651e0ef697c12c3c6e6939ddaa7d6577f",
+          "sha1": "c977ed6fc23fff5304159caaf6d73c8916fd0b65",
+          "md5": "3cc804217f8145406e2e549bfdfd508d"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../ondevice-kit-android/0.1.0/ondevice-kit-android-0.1.0.module",
+        "group": "com.gt15",
+        "module": "ondevice-kit-android",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../ondevice-kit-android/0.1.0/ondevice-kit-android-0.1.0.module",
+        "group": "com.gt15",
+        "module": "ondevice-kit-android",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../ondevice-kit-android/0.1.0/ondevice-kit-android-0.1.0.module",
+        "group": "com.gt15",
+        "module": "ondevice-kit-android",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../ondevice-kit-iosarm64/0.1.0/ondevice-kit-iosarm64-0.1.0.module",
+        "group": "com.gt15",
+        "module": "ondevice-kit-iosarm64",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../ondevice-kit-iosarm64/0.1.0/ondevice-kit-iosarm64-0.1.0.module",
+        "group": "com.gt15",
+        "module": "ondevice-kit-iosarm64",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../ondevice-kit-iosarm64/0.1.0/ondevice-kit-iosarm64-0.1.0.module",
+        "group": "com.gt15",
+        "module": "ondevice-kit-iosarm64",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../ondevice-kit-iossimulatorarm64/0.1.0/ondevice-kit-iossimulatorarm64-0.1.0.module",
+        "group": "com.gt15",
+        "module": "ondevice-kit-iossimulatorarm64",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../ondevice-kit-iossimulatorarm64/0.1.0/ondevice-kit-iossimulatorarm64-0.1.0.module",
+        "group": "com.gt15",
+        "module": "ondevice-kit-iossimulatorarm64",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../ondevice-kit-iossimulatorarm64/0.1.0/ondevice-kit-iossimulatorarm64-0.1.0.module",
+        "group": "com.gt15",
+        "module": "ondevice-kit-iossimulatorarm64",
+        "version": "0.1.0"
+      }
+    }
+  ]
+}
