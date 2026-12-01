@@ -6,8 +6,8 @@ import PackageDescription
 // - Releases: the zip attached to a GitHub release (scripts/release-swift-package.sh updates both lines below).
 // - This checkout: the local build, once `./gradlew :ondevice-kit:assembleOndeviceKitDebugXCFramework` has run.
 //   Build output is gitignored, so anyone installing the package from GitHub always gets the release.
-let releaseUrl = "https://github.com/george-toma-15/ondevice-kit/releases/download/0.0.0/OndeviceKit.xcframework.zip"
-let releaseChecksum = "0000000000000000000000000000000000000000000000000000000000000000"
+let releaseUrl = "https://github.com/george-toma-15/ondevice-kit/releases/download/0.1.0/OndeviceKit.xcframework.zip"
+let releaseChecksum = "22f4093d3ddf340ec68ffefffb0bc55a43ccc9b00c6d280b56da1b80751115d5"
 
 let localXCFramework = "ondevice-kit/build/XCFrameworks/debug/OndeviceKit.xcframework"
 let hasLocalBuild = FileManager.default.fileExists(atPath: Context.packageDirectory + "/" + localXCFramework)
